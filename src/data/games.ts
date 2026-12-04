@@ -1512,8 +1512,8 @@ export const games: Game[] = redactLibrary(handOverPremium(applyLibraryPatch([
     description: "A browser build of GTA V: Story Mode, ported to run in the browser.\n\n\"When a young street hustler, a retired bank robber and a terrifying psychopath find themselves entangled with some of the most frightening and deranged elements of the criminal underworld, the U.S. government and the entertainment industry, they must pull off a series of dangerous heists to survive in a ruthless city in which they can trust nobody, least of all each other.\" — Official Description.",
     controls: "On Server 5, use your keyboard to navigate the first screen — press Enter to start. Then WASD to move, mouse to look around, click to interact, Space to jump, keys to switch weapons and use items. Story Mode starts from the Prologue.\n\nOfficially released September 17, 2013, for Xbox 360 and PlayStation 3, with enhanced Xbox One / PlayStation 4 versions on November 18, 2014, PC on April 14, 2015, and an expanded PlayStation 5 / Xbox Series X|S version on March 15, 2022; the PC version became available on March 4, 2025. Players may also purchase access to GTA V as an add-on for the standalone versions of GTA Online.",
     thumbnail: "https://static.wikia.nocookie.net/gtawiki/images/7/76/CoverArt-GTAV.png/revision/latest?cb=20250708181846",
-    // GTA V defaults to Server 5, played inside the in-page frame.
-    openInNewTab: true,
+    // GTA V opens in a new tab by default. Server 5 (in-frame) and Server 6
+    // (recommended) are embedded options the player can pick below.
     sourceUrl: "https://playgta5.com/",
     servers: [
       {
@@ -1522,8 +1522,7 @@ export const games: Game[] = redactLibrary(handOverPremium(applyLibraryPatch([
         // The v2 build is handed over raw: it does not allow in-page play.
         url: "https://sigamespremiumrp.spideyiraj1925.workers.dev/",
         external: true,
-        recommended: true,
-        note: "Recommended fallback. Copy the link, open a new tab yourself and paste it there — this host does not allow in-page play.",
+        note: "Open in a new tab yourself and paste it there — this host does not allow in-page play.",
       },
       {
         id: "gta5v2",
@@ -1545,7 +1544,7 @@ export const games: Game[] = redactLibrary(handOverPremium(applyLibraryPatch([
         label: "Server 3 — newest, new tab",
         url: "https://playgta5.com/",
         external: true,
-        note: "Fallback copy-link for the newest build if in-page play is blocked. Open a new tab yourself and paste the copied link there.",
+        note: "Open in a new tab yourself and paste the copied link there.",
       },
       {
         id: "playgta5-pages",
@@ -1555,14 +1554,21 @@ export const games: Game[] = redactLibrary(handOverPremium(applyLibraryPatch([
         note: "Copy-link build. Open a new tab yourself and paste the copied link there.",
       },
       {
-        id: "hosted",
-        label: "Server 5 — newest build",
-        // Newest PlayTab build. It runs in the in-page frame with the full
-        // permission set (gamepad, pointer lock, screen wake lock, clipboard).
+        id: "playgta5-multiplayer",
+        label: "Server 5 — multiplayer",
         url: "https://playgta5.com/",
+        external: true,
+        note: "Multiplayer build. Open in a new tab — the multiplayer server does not play inside this frame.",
+      },
+      {
+        id: "playgta5-embedded",
+        label: "Server 6 — recommended",
+        // Recommended build. It runs in the in-page frame with the full
+        // permission set (gamepad, pointer lock, screen wake lock, clipboard).
+        url: "https://playgta5.site",
         recommended: true,
         preferred: true,
-        note: "Recommended. Runs right here inside SI GAMES — use your keyboard to navigate the first screen, then press Enter to start.",
+        note: "Recommended. Runs right here inside SI GAMES — use your keyboard to navigate the first screen, then press Enter to start. If it does not work, open the link in a new tab.",
       },
     ],
     type: "iframe",
