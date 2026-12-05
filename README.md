@@ -1,3 +1,6 @@
+
+https://github.com/user-attachments/assets/84a231d0-c1f7-4b36-bcd2-8c973e8253a8
+
 🎮 SI GAMES
 
 Your Gaming Universe. One Platform.
@@ -25,7 +28,7 @@ Features depend on the current implementation, browser compatibility, and the in
 
 🌐 Project Links
 
-* Main Platform hosted on freebuff : https://sigames.frebuff.app
+* Main Platform hosted on freebuff : https://sigames.freebuff.app
 ⸻
 
 🛠️ Technologies
